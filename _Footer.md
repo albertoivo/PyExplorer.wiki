@@ -1,1 +1,0 @@
-> _"A melhor maneira de prever o futuro é programá-lo."_ 🚀
